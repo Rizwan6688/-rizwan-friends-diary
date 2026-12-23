@@ -1,254 +1,134 @@
-<h1>Rizwan Friends Diary</h1>
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Rizwan Friends Diary</title>
-</head>
-<body>
-
-    <h1>Welcome to Rizwan Friends Diary</h1>
-
-    <h2>Our Friendship, Our Memories ❤️</h2>
-
-    <p>Welcome to our friends world!</p>
-
-    <button>Explore More</button>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
-<title>Rizwan Friends Diary</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rizwan Friends Diary ❤️</title>
 <style>
-body {
-    background: linear-gradient(135deg, #141e30, #243b55);
-    color: white;
-    text-align: center;
-    font-family: Arial;
-    padding-top: 100px;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#141e30,#243b55);
+ color:white;
+ text-align:center;
+ padding:20px;
 }
-
-h1 {
-    color: #00e5ff;
-    font-size: 32px;
+header{
+ padding:30px 10px;
 }
-
-h2 {
-    color: white;
+h1{color:#00e5ff}
+h2{color:#fff}
+.card{
+ background:#34495e;
+ margin:15px auto;
+ padding:20px;
+ border-radius:15px;
+ max-width:500px;
+ box-shadow:0 4px 10px #0005;
 }
-
-p {
-    font-size: 18px;
+input{
+ padding:12px;
+ border:0;
+ border-radius:8px;
+ margin:6px;
+ width:85%;
+ max-width:300px;
 }
-
-button {
-    background: #00e5ff;
-    color: black;
-    padding: 15px 30px;
-    border: none;
-    border-radius: 25px;
-    font-size: 17px;
+button{
+ background:#00e5ff;
+ color:#111;
+ padding:12px 22px;
+ border:0;
+ border-radius:25px;
+ margin:6px;
+ cursor:pointer;
+ font-size:16px;
 }
+.friend{
+ background:#263d55;
+ padding:14px;
+ margin:8px;
+ border-radius:10px;
+}
+footer{margin-top:40px;color:#ccc}
+.light{
+ background:#f5f5f5;
+ color:#222;
+}
+.light .card{background:#ddd;color:#222}
+.light .friend{background:#eee}
 </style>
 </head>
-
 <body>
 
-<h1>Rizwan Friends Diary</h1>
-<h2>Our Friendship ❤️</h2>
+<header>
+<h1>Welcome to Rizwan Friends Diary ❤️</h1>
+<h2>Our Friendship, Our Memories ❤️</h2>
 <p>Welcome to our friends world!</p>
-<button>Explore More</button>
+</header>
 
-</body>
-</html>
+<div class="card">
 <h2>Our Friends</h2>
-
-<div>
-  <p>Rizwan</p>
-  <p>Yeshwanth</p>
-  <p>Arjun</p>
-  <p>Sultan</p>
-  <p>Rakesh</p>
-  <p>Mukesh</p>
-</div>
-.friend {
-    background: #34495e;
-    margin: 15px;
-    padding: 20px;
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 0 4px 10px #000;
-}
-<div class="friend">Rizwan</div>
+<div id="friends">
+<div class="friend">Rizwan ❤️</div>
 <div class="friend">Yeshwanth</div>
 <div class="friend">Arjun</div>
 <div class="friend">Sultan</div>
 <div class="friend">Rakesh</div>
 <div class="friend">Mukesh</div>
-<h2>Contact Us</h2>
-
-<p>Welcome to Rizwan Friends Diary</p>
-
-<a href="mailto:yourmail@example.com">
-    Contact Us
-</a>
-<img src="https://placehold.co/150x150"
-alt="Rizwan"
-width="120">
-<nav>
-  <a href="#home">Home</a>
-  <a href="#friends">Friends</a>
-  <a href="#contact">Contact</a>
-</nav>
-nav {
-    background: #00e5ff;
-    padding: 15px;
-    border-radius: 15px;
-}
-
-nav a {
-    color: black;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
-<div id="home">
 </div>
-<div id="friends">
 </div>
-<div id="contact">
+
+<div class="card">
+<h2>Search Friends 🔍</h2>
+<input id="search" placeholder="Search Friends..." oninput="searchFriends()">
 </div>
+
+<div class="card">
+<h2>Add New Friend 👥</h2>
+<input id="newFriend" placeholder="Enter Friend Name">
+<button onclick="addFriend()">Add Friend</button>
+</div>
+
+<div class="card">
+<h2>Our Friendship ❤️</h2>
+<p>Friends are the family we choose.</p>
+<button onclick="changeTheme()">Change Theme 🌙</button>
+</div>
+
 <footer>
-    <h3>Rizwan Friends Diary</h3>
-    <p>Made with ❤️ by Rizwan</p>
-    <p>© 2026 All Rights Reserved</p>
+<h3>Rizwan Friends Diary</h3>
+<p>Made with ❤️ by Rizwan</p>
+<p>© 2026 All Rights Reserved</p>
 </footer>
-footer {
-    background: #101820;
-    color: white;
-    padding: 25px;
-    margin-top: 40px;
-    border-radius: 15px;
-}
-@media (max-width: 600px) {
-    body {
-        padding: 20px;
-    }
-
-    h1 {
-        font-size: 26px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 8px;
-    }
-
-    .friend {
-        width: auto;
-    }
-
-    button {
-        width: 80%;
-    }
-}
-<section id="login">
-    <h2>Welcome Back!</h2>
-
-    <input type="text" placeholder="Enter Your Name">
-
-    <br><br>
-
-    <input type="password" placeholder="Enter Password">
-
-    <br><br>
-
-    <button>Login</button>
-
-    <p>Welcome to Rizwan Friends Diary ❤️</p>
-</section>
-#login {
-    background: #34495e;
-    padding: 25px;
-    margin: 25px;
-    border-radius: 20px;
-}
-
-input {
-    padding: 12px;
-    border-radius: 10px;
-    border: none;
-    width: 80%;
-    margin: 5px;
-}
-<script>
-function loginUser() {
-    alert("Welcome to Rizwan Friends Diary!");
-}
-</script>
-<button onclick="loginUser()">Login</button>
-<section>
-    <h2>Add New Friend</h2>
-
-    <input type="text" id="friendName"
-    placeholder="Enter Friend Name">
-
-    <button onclick="addFriend()">Add Friend</button>
-
-    <div id="friendList"></div>
-</section>
 
 <script>
-function addFriend() {
-    let name = document.getElementById("friendName").value;
-
-    if(name.trim() !== "") {
-        let friend = document.createElement("div");
-        friend.className = "friend";
-        friend.innerText = name;
-
-        document.getElementById("friendList").appendChild(friend);
-
-        document.getElementById("friendName").value = "";
-    } else {
-        alert("Please enter a name!");
-    }
+function addFriend(){
+ let input=document.getElementById("newFriend");
+ let name=input.value.trim();
+ if(name===""){
+  alert("Please enter friend name!");
+  return;
+ }
+ let div=document.createElement("div");
+ div.className="friend";
+ div.textContent=name;
+ document.getElementById("friends").appendChild(div);
+ input.value="";
+ searchFriends();
+}
+function searchFriends(){
+ let value=document.getElementById("search").value.toLowerCase();
+ document.querySelectorAll(".friend").forEach(friend=>{
+  friend.style.display=friend.textContent.toLowerCase().includes(value)?"block":"none";
+ });
+}
+function changeTheme(){
+ document.body.classList.toggle("light");
 }
 </script>
-<input
-type="text"
-id="searchFriend"
-placeholder="Search Friends..."
-onkeyup="searchFriends()">
-function searchFriends() {
-    let input = document.getElementById("searchFriend").value.toLowerCase();
 
-    let friends = document.querySelectorAll(".friend");
-
-    friends.forEach(function(friend) {
-        if(friend.innerText.toLowerCase().includes(input)) {
-            friend.style.display = "block";
-        } else {
-            friend.style.display = "none";
-        }
-    });
-}
-<button onclick="changeMode()">Change Theme 🌙</button>
-function changeMode() {
-    document.body.classList.toggle("light");
-}
-.light {
-    background: #f5f5f5;
-    color: #222;
-}
-
-.light h2 {
-    color: #222;
-}
-
-.light .friend {
-    background: #ddd;
-    color: #222;
-}
+</body>
+</html>
